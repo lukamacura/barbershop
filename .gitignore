@@ -56,3 +56,6 @@ ehthumbs.db
 .turbo
 .parcel-cache
 *.local
+
+# Originalne fotografije (~740 MB); sajt koristi umanjene iz public/salon
+/public/Radza salon/

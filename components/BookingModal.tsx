@@ -8,13 +8,13 @@ const BARBERS = [
     id: 1,
     name: "Radža",
     role: "Frizer",
-    image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=500&fit=crop",
+    image: "/salon/radza.jpg",
   },
   {
     id: 2,
     name: "Luka",
     role: "Frizer",
-    image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&h=500&fit=crop",
+    image: "/salon/luka.jpg",
   },
 ];
 

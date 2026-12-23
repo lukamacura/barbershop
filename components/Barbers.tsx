@@ -3,6 +3,11 @@
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 
+const teamPhotos = [
+  { src: "/salon/tim-1.jpg", alt: "Berber Luka ispred znaka RS Barbershop" },
+  { src: "/salon/tim-2.jpg", alt: "Berber Radža ispred znaka RS Barbershop" },
+];
+
 function ScissorsIcon({ className = "" }: { className?: string }) {
   return (
     <svg
@@ -50,7 +55,7 @@ export function Barbers() {
       <div className="mx-auto max-w-6xl px-5 md:px-8">
         <div className="grid gap-12 lg:grid-cols-2 lg:gap-16 items-center">
 
-          {/* Left - Image: slides in from left */}
+          {/* Left - Team portraits: slides in from left */}
           <div
             className={`transition-all duration-[1s] ${
               inView
@@ -59,16 +64,19 @@ export function Barbers() {
             }`}
             style={{ transitionTimingFunction: "cubic-bezier(0.16, 1, 0.3, 1)" }}
           >
-            <div className="relative aspect-[3/4] overflow-hidden rounded-lg mx-auto max-w-[380px] lg:max-w-none group">
-              <Image
-                src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=600&h=800&fit=crop"
-                alt="Profesionalni berber na poslu"
-                fill
-                className="object-cover transition-transform duration-700 group-hover:scale-105"
-                sizes="(max-width: 1024px) 100vw, 50vw"
-                priority
-              />
-              <div className="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-500" />
+            <div className="grid grid-cols-2 gap-3 md:gap-4 mx-auto max-w-[560px] lg:max-w-none">
+              {teamPhotos.map((photo) => (
+                <div key={photo.src} className="relative aspect-[2/3] overflow-hidden rounded-lg group">
+                  <Image
+                    src={photo.src}
+                    alt={photo.alt}
+                    fill
+                    className="object-cover transition-transform duration-700 group-hover:scale-105"
+                    sizes="(max-width: 640px) 50vw, 280px"
+                  />
+                  <div className="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-colors duration-500" />
+                </div>
+              ))}
             </div>
           </div>
 

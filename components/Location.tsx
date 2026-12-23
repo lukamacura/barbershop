@@ -82,8 +82,8 @@ export function Location() {
             {/* Image with hover zoom */}
             <div className="relative aspect-[4/3] overflow-hidden mb-8 group">
               <Image
-                src="https://images.unsplash.com/photo-1585747860715-2ba37e788b70?w=800&h=600&fit=crop"
-                alt="Enterijer barbershopa"
+                src="/salon/enterijer.jpg"
+                alt="Enterijer salona RS Barbershop"
                 fill
                 className="object-cover transition-transform duration-700 group-hover:scale-105"
                 sizes="(max-width: 1024px) 100vw, 50vw"
